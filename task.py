@@ -35,7 +35,6 @@ a hyperparameter search cannot do at all.
 """
 
 import math
-import random
 
 import torch
 import torch.nn as nn

@@ -43,7 +43,6 @@ uninterpretable, which destroys the log's value even when the accuracy improves
 -- and the log is the point.
 """
 
-import copy
 import json
 import math
 import random
